@@ -16,7 +16,7 @@ const App = () => {
     outputStyle: 'Professional',
     length: 'Medium',
     behavior: 'Balanced',
-    language: 'English' // Default Language
+    language: 'English' 
   });
 
   // --- API HANDLER ---
@@ -30,7 +30,8 @@ const App = () => {
     setResult(null); 
 
     try {
-      const res = await fetch('http://localhost:5000/api/improve-prompt', {
+      // 👇 IMPORTANT: Yahan humne tera Live Render Backend URL daal diya hai
+      const res = await fetch('https://day33-promptai.onrender.com/api/improve-prompt', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
